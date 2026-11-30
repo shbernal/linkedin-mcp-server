@@ -7,7 +7,6 @@ feature/724-job-tracker-actions -
 feature/tracker-pagination -
 feature/easy-apply-submit 1427
 feature/easy-apply-dialog -
-feature/search-jobs-start 1521
 feature/search-jobs-dismiss-ids -
 local/hold-message-send -
 local/fork-meta -
