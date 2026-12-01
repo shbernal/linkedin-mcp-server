@@ -105,6 +105,14 @@
       "description": "List job postings saved by the authenticated LinkedIn user"
     },
     {
+      "name": "unsave_job",
+      "description": "Remove a job from the saved jobs through the job tracker"
+    },
+    {
+      "name": "archive_job",
+      "description": "Move a job to the job tracker's archived tab"
+    },
+    {
       "name": "save_job",
       "description": "Save a job posting to the authenticated LinkedIn user's saved jobs"
     },
