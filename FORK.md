@@ -12,6 +12,7 @@ this list.
 
 | Tool or parameter | What it does | Upstream PR |
 | --- | --- | --- |
+| `save_job` | Saves a job from its posting | - (issue [#869](https://github.com/stickerdaniel/linkedin-mcp-server/issues/869)) |
 | `unsave_job`, `archive_job` | Unsave or archive a job from the job tracker | - |
 | `get_saved_jobs` | Walks every page of a tracker tab, not just the first ten jobs | - |
 | `search_jobs` `dismiss_ids` | Dismisses known jobs while searching | - (issue [#1519](https://github.com/stickerdaniel/linkedin-mcp-server/issues/1519)) |

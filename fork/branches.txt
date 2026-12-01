@@ -3,6 +3,7 @@
 # after the branch it is cut from. A branch that a later one contains can come
 # in through that later merge instead of its own. local/ branches never go
 # upstream and merge last.
+feature/869-save-job -
 feature/724-job-tracker-actions -
 feature/tracker-pagination -
 feature/search-jobs-dismiss-ids -
